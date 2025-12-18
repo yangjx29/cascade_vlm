@@ -1,0 +1,2765 @@
+{
+  "config": {
+    "dataset": "dogs120",
+    "tau": 1.0,
+    "mode": "few_shot",
+    "max_samples": null,
+    "test_folder": "/data/yjx/MLLM/Try_again/datasets/dogs_120/images_discovery_all_1"
+  },
+  "metrics": {
+    "total_samples": 114,
+    "overall_accuracy": 0.543859649122807,
+    "clip_top1_accuracy": 0.47368421052631576,
+    "clip_top1_correct": 54,
+    "clip_only_decisions": 78,
+    "clip_only_correct": 44,
+    "lvlm_calls": 36,
+    "lvlm_rate": 0.3157894736842105,
+    "lvlm_correct": 18,
+    "lvlm_accuracy_when_used": 0.5,
+    "entropy_stats": {
+      "mean": NaN,
+      "std": NaN,
+      "min": NaN,
+      "max": NaN
+    }
+  },
+  "results": [
+    {
+      "image": "000.Chihuaha_n02085620_3488.jpg",
+      "true_class": "Chihuaha",
+      "clip_top1": "Toy Terrier",
+      "clip_top1_correct": false,
+      "prediction": "Toy Terrier",
+      "correct": false,
+      "used_lvlm": false,
+      "entropy": NaN,
+      "top_k_candidates": [
+        "Toy Terrier",
+        "Italian Greyhound",
+        "Miniature Pinscher",
+        "Mexican Hairless",
+        "Chihuaha"
+      ],
+      "top_k_probs": [
+        0.84619140625,
+        0.05242919921875,
+        0.04486083984375,
+        0.0208587646484375,
+        0.00450897216796875
+      ]
+    },
+    {
+      "image": "001.Japanese_Spaniel_n02085782_1691.jpg",
+      "true_class": "Japanese Spaniel",
+      "clip_top1": "Japanese Spaniel",
+      "clip_top1_correct": true,
+      "prediction": "Japanese Spaniel",
+      "correct": true,
+      "used_lvlm": false,
+      "entropy": NaN,
+      "top_k_candidates": [
+        "Japanese Spaniel",
+        "Tibetan Terrier",
+        "Blenheim Spaniel",
+        "Maltese Dog",
+        "English Springer Spaniel"
+      ],
+      "top_k_probs": [
+        0.66796875,
+        0.177001953125,
+        0.055694580078125,
+        0.025909423828125,
+        0.01149749755859375
+      ]
+    },
+    {
+      "image": "002.Maltese_Dog_n02085936_16355.jpg",
+      "true_class": "Maltese Dog",
+      "clip_top1": "Sealyham Terrier",
+      "clip_top1_correct": false,
+      "prediction": "Sealyham Terrier",
+      "correct": false,
+      "used_lvlm": false,
+      "entropy": NaN,
+      "top_k_candidates": [
+        "Sealyham Terrier",
+        "Maltese Dog",
+        "West Highland White Terrier",
+        "Wirehaired Fox Terrier",
+        "Norwich Terrier"
+      ],
+      "top_k_probs": [
+        0.40576171875,
+        0.1337890625,
+        0.1126708984375,
+        0.0750732421875,
+        0.05755615234375
+      ]
+    },
+    {
+      "image": "003.Pekinese_n02086079_8902.jpg",
+      "true_class": "Pekinese",
+      "clip_top1": "Pekinese",
+      "clip_top1_correct": true,
+      "prediction": "Pekinese",
+      "correct": true,
+      "used_lvlm": false,
+      "entropy": NaN,
+      "top_k_candidates": [
+        "Pekinese",
+        "Japanese Spaniel",
+        "Shih-Tzu",
+        "Norfolk Terrier",
+        "Brabancon Griffon"
+      ],
+      "top_k_probs": [
+        0.755859375,
+        0.05828857421875,
+        0.045379638671875,
+        0.044677734375,
+        0.04400634765625
+      ]
+    },
+    {
+      "image": "005.Blenheim_Spaniel_n02086646_3986.jpg",
+      "true_class": "Blenheim Spaniel",
+      "clip_top1": "Japanese Spaniel",
+      "clip_top1_correct": false,
+      "prediction": "Japanese Spaniel",
+      "correct": false,
+      "used_lvlm": false,
+      "entropy": NaN,
+      "top_k_candidates": [
+        "Japanese Spaniel",
+        "Cocker Spaniel",
+        "Blenheim Spaniel",
+        "Shih-Tzu",
+        "Pekinese"
+      ],
+      "top_k_probs": [
+        0.822265625,
+        0.06964111328125,
+        0.0654296875,
+        0.018157958984375,
+        0.00885009765625
+      ]
+    },
+    {
+      "image": "006.Papillon_n02086910_4388.jpg",
+      "true_class": "Papillon",
+      "clip_top1": "Japanese Spaniel",
+      "clip_top1_correct": false,
+      "prediction": "Japanese Spaniel",
+      "correct": false,
+      "used_lvlm": false,
+      "entropy": NaN,
+      "top_k_candidates": [
+        "Japanese Spaniel",
+        "Shetland Sheepdog",
+        "Pekinese",
+        "Papillon",
+        "Blenheim Spaniel"
+      ],
+      "top_k_probs": [
+        0.482421875,
+        0.2208251953125,
+        0.0799560546875,
+        0.0298919677734375,
+        0.0294189453125
+      ]
+    },
+    {
+      "image": "007.Toy_Terrier_n02087046_4402.jpg",
+      "true_class": "Toy Terrier",
+      "clip_top1": "Borzoi",
+      "clip_top1_correct": false,
+      "prediction": "Mexican Hairless",
+      "correct": false,
+      "used_lvlm": true,
+      "entropy": 2.806640625,
+      "top_k_candidates": [
+        "Borzoi",
+        "Mexican Hairless",
+        "Whippet",
+        "Ibizian Hound",
+        "Italian Greyhound"
+      ],
+      "top_k_probs": [
+        0.1934814453125,
+        0.157958984375,
+        0.09283447265625,
+        0.08721923828125,
+        0.08453369140625
+      ]
+    },
+    {
+      "image": "008.Rhodesian_Ridgeback_n02087394_3795.jpg",
+      "true_class": "Rhodesian Ridgeback",
+      "clip_top1": "Rhodesian Ridgeback",
+      "clip_top1_correct": true,
+      "prediction": "Rhodesian Ridgeback",
+      "correct": true,
+      "used_lvlm": false,
+      "entropy": NaN,
+      "top_k_candidates": [
+        "Rhodesian Ridgeback",
+        "Vizsla",
+        "Malinois",
+        "Walker Hound",
+        "Boxer"
+      ],
+      "top_k_probs": [
+        0.8798828125,
+        0.028289794921875,
+        0.0099334716796875,
+        0.00933074951171875,
+        0.007732391357421875
+      ]
+    },
+    {
+      "image": "009.Afghan_Hound_n02088094_6035.jpg",
+      "true_class": "Afghan Hound",
+      "clip_top1": "Afghan Hound",
+      "clip_top1_correct": true,
+      "prediction": "Afghan Hound",
+      "correct": true,
+      "used_lvlm": false,
+      "entropy": NaN,
+      "top_k_candidates": [
+        "Afghan Hound",
+        "Flat-coated Retriever",
+        "Saluki",
+        "Blenheim Spaniel",
+        "Gordon Setter"
+      ],
+      "top_k_probs": [
+        0.90673828125,
+        0.0188140869140625,
+        0.0160980224609375,
+        0.01007080078125,
+        0.00725555419921875
+      ]
+    },
+    {
+      "image": "010.Basset_Hound_n02088238_7181.jpg",
+      "true_class": "Basset Hound",
+      "clip_top1": "Basset Hound",
+      "clip_top1_correct": true,
+      "prediction": "Basset Hound",
+      "correct": true,
+      "used_lvlm": false,
+      "entropy": NaN,
+      "top_k_candidates": [
+        "Basset Hound",
+        "Walker Hound",
+        "Beagle",
+        "English Foxhound",
+        "Black-and-tan Coonhound"
+      ],
+      "top_k_probs": [
+        0.5068359375,
+        0.1451416015625,
+        0.09375,
+        0.08941650390625,
+        0.0290374755859375
+      ]
+    },
+    {
+      "image": "011.Beagle_n02088364_4052.jpg",
+      "true_class": "Beagle",
+      "clip_top1": "Beagle",
+      "clip_top1_correct": true,
+      "prediction": "Beagle",
+      "correct": true,
+      "used_lvlm": false,
+      "entropy": NaN,
+      "top_k_candidates": [
+        "Beagle",
+        "Basset Hound",
+        "English Foxhound",
+        "EntleBucher",
+        "Japanese Spaniel"
+      ],
+      "top_k_probs": [
+        0.6611328125,
+        0.08673095703125,
+        0.064453125,
+        0.062469482421875,
+        0.04095458984375
+      ]
+    },
+    {
+      "image": "012.Bloodhound_n02088466_4731.jpg",
+      "true_class": "Bloodhound",
+      "clip_top1": "Rhodesian Ridgeback",
+      "clip_top1_correct": false,
+      "prediction": "Rhodesian Ridgeback",
+      "correct": false,
+      "used_lvlm": true,
+      "entropy": 1.83984375,
+      "top_k_candidates": [
+        "Rhodesian Ridgeback",
+        "Bull Mastiff",
+        "Bloodhound",
+        "Black-and-tan Coonhound",
+        "Weimaraner"
+      ],
+      "top_k_probs": [
+        0.55859375,
+        0.157470703125,
+        0.0511474609375,
+        0.03570556640625,
+        0.023040771484375
+      ]
+    },
+    {
+      "image": "013.Bluetick_n02088632_4058.jpg",
+      "true_class": "Bluetick",
+      "clip_top1": "Black-and-tan Coonhound",
+      "clip_top1_correct": false,
+      "prediction": "Black-and-tan Coonhound",
+      "correct": false,
+      "used_lvlm": false,
+      "entropy": NaN,
+      "top_k_candidates": [
+        "Black-and-tan Coonhound",
+        "Walker Hound",
+        "Bluetick",
+        "African Hunting Dog",
+        "English Foxhound"
+      ],
+      "top_k_probs": [
+        0.50048828125,
+        0.11883544921875,
+        0.0635986328125,
+        0.0616455078125,
+        0.055267333984375
+      ]
+    },
+    {
+      "image": "015.Walker_Hound_n02089867_24.jpg",
+      "true_class": "Walker Hound",
+      "clip_top1": "German Short-haired Pointer",
+      "clip_top1_correct": false,
+      "prediction": "German Short-haired Pointer",
+      "correct": false,
+      "used_lvlm": false,
+      "entropy": NaN,
+      "top_k_candidates": [
+        "German Short-haired Pointer",
+        "English Setter",
+        "African Hunting Dog",
+        "Walker Hound",
+        "Black-and-tan Coonhound"
+      ],
+      "top_k_probs": [
+        0.93408203125,
+        0.01291656494140625,
+        0.0119476318359375,
+        0.00833892822265625,
+        0.007022857666015625
+      ]
+    },
+    {
+      "image": "016.English_Foxhound_n02089973_1907.jpg",
+      "true_class": "English Foxhound",
+      "clip_top1": "Walker Hound",
+      "clip_top1_correct": false,
+      "prediction": "English Foxhound",
+      "correct": true,
+      "used_lvlm": true,
+      "entropy": 2.462890625,
+      "top_k_candidates": [
+        "Walker Hound",
+        "English Foxhound",
+        "Basset Hound",
+        "Beagle",
+        "Wirehaired Fox Terrier"
+      ],
+      "top_k_probs": [
+        0.349609375,
+        0.1368408203125,
+        0.1226806640625,
+        0.06988525390625,
+        0.056182861328125
+      ]
+    },
+    {
+      "image": "017.Redbone_n02090379_3996.jpg",
+      "true_class": "Redbone",
+      "clip_top1": "Chesapeake Bay Retriever",
+      "clip_top1_correct": false,
+      "prediction": "Rhodesian Ridgeback",
+      "correct": false,
+      "used_lvlm": true,
+      "entropy": 3.119140625,
+      "top_k_candidates": [
+        "Chesapeake Bay Retriever",
+        "Rhodesian Ridgeback",
+        "Irish Terrier",
+        "Irish Setter",
+        "Vizsla"
+      ],
+      "top_k_probs": [
+        0.160400390625,
+        0.0972900390625,
+        0.07818603515625,
+        0.06903076171875,
+        0.06903076171875
+      ]
+    },
+    {
+      "image": "018.Borzoi_n02090622_6976.jpg",
+      "true_class": "Borzoi",
+      "clip_top1": "Borzoi",
+      "clip_top1_correct": true,
+      "prediction": "Borzoi",
+      "correct": true,
+      "used_lvlm": false,
+      "entropy": NaN,
+      "top_k_candidates": [
+        "Borzoi",
+        "Saluki",
+        "Ibizian Hound",
+        "Afghan Hound",
+        "Kuvasz"
+      ],
+      "top_k_probs": [
+        0.96875,
+        0.0107574462890625,
+        0.0047760009765625,
+        0.0026378631591796875,
+        0.0023632049560546875
+      ]
+    },
+    {
+      "image": "019.Irish_Wolfhound_n02090721_537.jpg",
+      "true_class": "Irish Wolfhound",
+      "clip_top1": "Irish Wolfhound",
+      "clip_top1_correct": true,
+      "prediction": "Irish Wolfhound",
+      "correct": true,
+      "used_lvlm": false,
+      "entropy": NaN,
+      "top_k_candidates": [
+        "Irish Wolfhound",
+        "Scottish Deerhound",
+        "Standard Schnauzer",
+        "Wirehaired Fox Terrier",
+        "Bedlington Terrier"
+      ],
+      "top_k_probs": [
+        0.66455078125,
+        0.100341796875,
+        0.070068359375,
+        0.031585693359375,
+        0.0296630859375
+      ]
+    },
+    {
+      "image": "020.Italian_Greyhound_n02091032_490.jpg",
+      "true_class": "Italian Greyhound",
+      "clip_top1": "Italian Greyhound",
+      "clip_top1_correct": true,
+      "prediction": "Italian Greyhound",
+      "correct": true,
+      "used_lvlm": false,
+      "entropy": NaN,
+      "top_k_candidates": [
+        "Italian Greyhound",
+        "Whippet",
+        "Mexican Hairless",
+        "Ibizian Hound",
+        "African Hunting Dog"
+      ],
+      "top_k_probs": [
+        0.625,
+        0.34521484375,
+        0.00612640380859375,
+        0.00566864013671875,
+        0.0037746429443359375
+      ]
+    },
+    {
+      "image": "021.Whippet_n02091134_15784.jpg",
+      "true_class": "Whippet",
+      "clip_top1": "Walker Hound",
+      "clip_top1_correct": false,
+      "prediction": "Whippet",
+      "correct": true,
+      "used_lvlm": true,
+      "entropy": 2.66015625,
+      "top_k_candidates": [
+        "Walker Hound",
+        "Whippet",
+        "Ibizian Hound",
+        "Borzoi",
+        "African Hunting Dog"
+      ],
+      "top_k_probs": [
+        0.180908203125,
+        0.17529296875,
+        0.15966796875,
+        0.08026123046875,
+        0.0625
+      ]
+    },
+    {
+      "image": "022.Ibizian_Hound_n02091244_5818.jpg",
+      "true_class": "Ibizian Hound",
+      "clip_top1": "Bull Mastiff",
+      "clip_top1_correct": false,
+      "prediction": "Walker Hound",
+      "correct": false,
+      "used_lvlm": true,
+      "entropy": 2.533203125,
+      "top_k_candidates": [
+        "Bull Mastiff",
+        "Welsh Springer Spaniel",
+        "English Foxhound",
+        "Rhodesian Ridgeback",
+        "Walker Hound"
+      ],
+      "top_k_probs": [
+        0.1844482421875,
+        0.1529541015625,
+        0.1370849609375,
+        0.1229248046875,
+        0.09722900390625
+      ]
+    },
+    {
+      "image": "023.Norwegian_Elkhound_n02091467_4362.jpg",
+      "true_class": "Norwegian Elkhound",
+      "clip_top1": "Norwegian Elkhound",
+      "clip_top1_correct": true,
+      "prediction": "Norwegian Elkhound",
+      "correct": true,
+      "used_lvlm": false,
+      "entropy": 0.6787109375,
+      "top_k_candidates": [
+        "Norwegian Elkhound",
+        "Schipperke",
+        "Eskimo Dog",
+        "Malamute",
+        "Siberian Husky"
+      ],
+      "top_k_probs": [
+        0.87353515625,
+        0.031829833984375,
+        0.022918701171875,
+        0.01702880859375,
+        0.0157470703125
+      ]
+    },
+    {
+      "image": "024.Otterhound_n02091635_2068.jpg",
+      "true_class": "Otterhound",
+      "clip_top1": "Soft-coated Wheaten Terrier",
+      "clip_top1_correct": false,
+      "prediction": "Soft-coated Wheaten Terrier",
+      "correct": false,
+      "used_lvlm": false,
+      "entropy": NaN,
+      "top_k_candidates": [
+        "Soft-coated Wheaten Terrier",
+        "Otterhound",
+        "Tibetan Terrier",
+        "Norfolk Terrier",
+        "Sealyham Terrier"
+      ],
+      "top_k_probs": [
+        0.415283203125,
+        0.11181640625,
+        0.09271240234375,
+        0.07928466796875,
+        0.06573486328125
+      ]
+    },
+    {
+      "image": "025.Saluki_n02091831_11021.jpg",
+      "true_class": "Saluki",
+      "clip_top1": "Bedlington Terrier",
+      "clip_top1_correct": false,
+      "prediction": "Bedlington Terrier",
+      "correct": false,
+      "used_lvlm": false,
+      "entropy": NaN,
+      "top_k_candidates": [
+        "Bedlington Terrier",
+        "Borzoi",
+        "Lakeland Terrier",
+        "Whippet",
+        "Irish Wolfhound"
+      ],
+      "top_k_probs": [
+        0.70166015625,
+        0.08245849609375,
+        0.055816650390625,
+        0.0263671875,
+        0.0181121826171875
+      ]
+    },
+    {
+      "image": "026.Scottish_Deerhound_n02092002_1727.jpg",
+      "true_class": "Scottish Deerhound",
+      "clip_top1": "Scottish Deerhound",
+      "clip_top1_correct": true,
+      "prediction": "Scottish Deerhound",
+      "correct": true,
+      "used_lvlm": false,
+      "entropy": NaN,
+      "top_k_candidates": [
+        "Scottish Deerhound",
+        "Irish Wolfhound",
+        "Norwegian Elkhound",
+        "Leonberg",
+        "Wirehaired Fox Terrier"
+      ],
+      "top_k_probs": [
+        0.83349609375,
+        0.135986328125,
+        0.01433563232421875,
+        0.0018224716186523438,
+        0.0017948150634765625
+      ]
+    },
+    {
+      "image": "027.Weimaraner_n02092339_4003.jpg",
+      "true_class": "Weimaraner",
+      "clip_top1": "Weimaraner",
+      "clip_top1_correct": true,
+      "prediction": "Weimaraner",
+      "correct": true,
+      "used_lvlm": false,
+      "entropy": NaN,
+      "top_k_candidates": [
+        "Weimaraner",
+        "Basset Hound",
+        "Italian Greyhound",
+        "Whippet",
+        "Irish Setter"
+      ],
+      "top_k_probs": [
+        0.63525390625,
+        0.119384765625,
+        0.058197021484375,
+        0.040618896484375,
+        0.020751953125
+      ]
+    },
+    {
+      "image": "028.Staffordshire_Bullterrier_n02093256_11732.jpg",
+      "true_class": "Staffordshire Bullterrier",
+      "clip_top1": "Staffordshire Bullterrier",
+      "clip_top1_correct": true,
+      "prediction": "Staffordshire Bullterrier",
+      "correct": true,
+      "used_lvlm": false,
+      "entropy": NaN,
+      "top_k_candidates": [
+        "Staffordshire Bullterrier",
+        "Bull Mastiff",
+        "American Staffordshire Terrier",
+        "Bouvier des Flandres",
+        "Brabancon Griffon"
+      ],
+      "top_k_probs": [
+        0.880859375,
+        0.04742431640625,
+        0.043853759765625,
+        0.017181396484375,
+        0.005489349365234375
+      ]
+    },
+    {
+      "image": "029.American_Staffordshire_Terrier_n02093428_3353.jpg",
+      "true_class": "American Staffordshire Terrier",
+      "clip_top1": "American Staffordshire Terrier",
+      "clip_top1_correct": true,
+      "prediction": "American Staffordshire Terrier",
+      "correct": true,
+      "used_lvlm": false,
+      "entropy": NaN,
+      "top_k_candidates": [
+        "American Staffordshire Terrier",
+        "Staffordshire Bullterrier",
+        "Bull Mastiff",
+        "Great Dane",
+        "Boxer"
+      ],
+      "top_k_probs": [
+        0.5791015625,
+        0.367919921875,
+        0.024658203125,
+        0.01043701171875,
+        0.004856109619140625
+      ]
+    },
+    {
+      "image": "030.Bedlington_Terrier_n02093647_79.jpg",
+      "true_class": "Bedlington Terrier",
+      "clip_top1": "Bedlington Terrier",
+      "clip_top1_correct": true,
+      "prediction": "Bedlington Terrier",
+      "correct": true,
+      "used_lvlm": false,
+      "entropy": NaN,
+      "top_k_candidates": [
+        "Bedlington Terrier",
+        "Sealyham Terrier",
+        "Standard Poodle",
+        "Lakeland Terrier",
+        "Airedale"
+      ],
+      "top_k_probs": [
+        0.270751953125,
+        0.214111328125,
+        0.18896484375,
+        0.08648681640625,
+        0.04022216796875
+      ]
+    },
+    {
+      "image": "031.Border_Terrier_n02093754_7403.jpg",
+      "true_class": "Border Terrier",
+      "clip_top1": "Border Terrier",
+      "clip_top1_correct": true,
+      "prediction": "Border Terrier",
+      "correct": true,
+      "used_lvlm": false,
+      "entropy": NaN,
+      "top_k_candidates": [
+        "Border Terrier",
+        "Norfolk Terrier",
+        "Lakeland Terrier",
+        "Wirehaired Fox Terrier",
+        "Irish Terrier"
+      ],
+      "top_k_probs": [
+        0.79345703125,
+        0.06024169921875,
+        0.037689208984375,
+        0.034332275390625,
+        0.0178070068359375
+      ]
+    },
+    {
+      "image": "032.Kerry_Blue_Terrier_n02093859_393.jpg",
+      "true_class": "Kerry Blue Terrier",
+      "clip_top1": "Kerry Blue Terrier",
+      "clip_top1_correct": true,
+      "prediction": "Kerry Blue Terrier",
+      "correct": true,
+      "used_lvlm": false,
+      "entropy": NaN,
+      "top_k_candidates": [
+        "Kerry Blue Terrier",
+        "Standard Schnauzer",
+        "Giant Schnauzer",
+        "Bouvier des Flandres",
+        "Affenpinscher"
+      ],
+      "top_k_probs": [
+        0.5771484375,
+        0.22607421875,
+        0.07574462890625,
+        0.06683349609375,
+        0.015869140625
+      ]
+    },
+    {
+      "image": "033.Irish_Terrier_n02093991_1276.jpg",
+      "true_class": "Irish Terrier",
+      "clip_top1": "Irish Terrier",
+      "clip_top1_correct": true,
+      "prediction": "Irish Terrier",
+      "correct": true,
+      "used_lvlm": true,
+      "entropy": 1.8359375,
+      "top_k_candidates": [
+        "Irish Terrier",
+        "Norwich Terrier",
+        "Soft-coated Wheaten Terrier",
+        "Norfolk Terrier",
+        "Australian Terrier"
+      ],
+      "top_k_probs": [
+        0.376708984375,
+        0.29345703125,
+        0.09228515625,
+        0.0789794921875,
+        0.031890869140625
+      ]
+    },
+    {
+      "image": "034.Norfolk_Terrier_n02094114_99.jpg",
+      "true_class": "Norfolk Terrier",
+      "clip_top1": "Irish Terrier",
+      "clip_top1_correct": false,
+      "prediction": "Irish Terrier",
+      "correct": false,
+      "used_lvlm": false,
+      "entropy": NaN,
+      "top_k_candidates": [
+        "Irish Terrier",
+        "Norfolk Terrier",
+        "Australian Terrier",
+        "Lakeland Terrier",
+        "Border Terrier"
+      ],
+      "top_k_probs": [
+        0.468994140625,
+        0.1837158203125,
+        0.07196044921875,
+        0.053466796875,
+        0.045013427734375
+      ]
+    },
+    {
+      "image": "035.Norwich_Terrier_n02094258_2911.jpg",
+      "true_class": "Norwich Terrier",
+      "clip_top1": "Yorkshire Terrier",
+      "clip_top1_correct": false,
+      "prediction": "Yorkshire Terrier",
+      "correct": false,
+      "used_lvlm": false,
+      "entropy": NaN,
+      "top_k_candidates": [
+        "Yorkshire Terrier",
+        "Silky Terrier",
+        "Norfolk Terrier",
+        "Norwich Terrier",
+        "Australian Terrier"
+      ],
+      "top_k_probs": [
+        0.292724609375,
+        0.231689453125,
+        0.1617431640625,
+        0.1319580078125,
+        0.05767822265625
+      ]
+    },
+    {
+      "image": "036.Yorkshire_Terrier_n02094433_730.jpg",
+      "true_class": "Yorkshire Terrier",
+      "clip_top1": "Yorkshire Terrier",
+      "clip_top1_correct": true,
+      "prediction": "Yorkshire Terrier",
+      "correct": true,
+      "used_lvlm": false,
+      "entropy": NaN,
+      "top_k_candidates": [
+        "Yorkshire Terrier",
+        "Silky Terrier",
+        "Australian Terrier",
+        "Norwich Terrier",
+        "Norfolk Terrier"
+      ],
+      "top_k_probs": [
+        0.5693359375,
+        0.356201171875,
+        0.038116455078125,
+        0.0067291259765625,
+        0.006626129150390625
+      ]
+    },
+    {
+      "image": "037.Wirehaired_Fox_Terrier_n02095314_3512.jpg",
+      "true_class": "Wirehaired Fox Terrier",
+      "clip_top1": "Japanese Spaniel",
+      "clip_top1_correct": false,
+      "prediction": "Standard Schnauzer",
+      "correct": false,
+      "used_lvlm": true,
+      "entropy": 2.376953125,
+      "top_k_candidates": [
+        "Japanese Spaniel",
+        "Sealyham Terrier",
+        "Bedlington Terrier",
+        "Miniature Schnauzer",
+        "Standard Schnauzer"
+      ],
+      "top_k_probs": [
+        0.331298828125,
+        0.2138671875,
+        0.1075439453125,
+        0.048492431640625,
+        0.0421142578125
+      ]
+    },
+    {
+      "image": "038.Lakeland_Terrier_n02095570_4782.jpg",
+      "true_class": "Lakeland Terrier",
+      "clip_top1": "Kerry Blue Terrier",
+      "clip_top1_correct": false,
+      "prediction": "Standard Poodle",
+      "correct": false,
+      "used_lvlm": true,
+      "entropy": 2.34375,
+      "top_k_candidates": [
+        "Kerry Blue Terrier",
+        "Flat-coated Retriever",
+        "Standard Schnauzer",
+        "Scotch Terrier",
+        "Standard Poodle"
+      ],
+      "top_k_probs": [
+        0.3916015625,
+        0.165771484375,
+        0.060028076171875,
+        0.055511474609375,
+        0.052978515625
+      ]
+    },
+    {
+      "image": "039.Sealyham_Terrier_n02095889_610.jpg",
+      "true_class": "Sealyham Terrier",
+      "clip_top1": "Sealyham Terrier",
+      "clip_top1_correct": true,
+      "prediction": "Sealyham Terrier",
+      "correct": true,
+      "used_lvlm": false,
+      "entropy": NaN,
+      "top_k_candidates": [
+        "Sealyham Terrier",
+        "West Highland White Terrier",
+        "Wirehaired Fox Terrier",
+        "Old English Sheepdog",
+        "Scotch Terrier"
+      ],
+      "top_k_probs": [
+        0.89990234375,
+        0.054046630859375,
+        0.018096923828125,
+        0.00560760498046875,
+        0.005352020263671875
+      ]
+    },
+    {
+      "image": "040.Airedale_n02096051_8826.jpg",
+      "true_class": "Airedale",
+      "clip_top1": "Otterhound",
+      "clip_top1_correct": false,
+      "prediction": "Otterhound",
+      "correct": false,
+      "used_lvlm": false,
+      "entropy": NaN,
+      "top_k_candidates": [
+        "Otterhound",
+        "Airedale",
+        "Irish Terrier",
+        "Lakeland Terrier",
+        "Wirehaired Fox Terrier"
+      ],
+      "top_k_probs": [
+        0.5068359375,
+        0.167236328125,
+        0.09832763671875,
+        0.07305908203125,
+        0.0256500244140625
+      ]
+    },
+    {
+      "image": "041.Cairn_n02096177_5206.jpg",
+      "true_class": "Cairn",
+      "clip_top1": "Yorkshire Terrier",
+      "clip_top1_correct": false,
+      "prediction": "Yorkshire Terrier",
+      "correct": false,
+      "used_lvlm": false,
+      "entropy": NaN,
+      "top_k_candidates": [
+        "Yorkshire Terrier",
+        "Silky Terrier",
+        "Norwich Terrier",
+        "Norfolk Terrier",
+        "Australian Terrier"
+      ],
+      "top_k_probs": [
+        0.5517578125,
+        0.219482421875,
+        0.05816650390625,
+        0.05816650390625,
+        0.0452880859375
+      ]
+    },
+    {
+      "image": "042.Australian_Terrier_n02096294_3554.jpg",
+      "true_class": "Australian Terrier",
+      "clip_top1": "Yorkshire Terrier",
+      "clip_top1_correct": false,
+      "prediction": "Yorkshire Terrier",
+      "correct": false,
+      "used_lvlm": false,
+      "entropy": NaN,
+      "top_k_candidates": [
+        "Yorkshire Terrier",
+        "Silky Terrier",
+        "Norwich Terrier",
+        "Australian Terrier",
+        "Norfolk Terrier"
+      ],
+      "top_k_probs": [
+        0.52197265625,
+        0.4326171875,
+        0.014801025390625,
+        0.01171112060546875,
+        0.00986480712890625
+      ]
+    },
+    {
+      "image": "043.Dandi_Dinmont_n02096437_730.jpg",
+      "true_class": "Dandi Dinmont",
+      "clip_top1": "Wirehaired Fox Terrier",
+      "clip_top1_correct": false,
+      "prediction": "Norfolk Terrier",
+      "correct": false,
+      "used_lvlm": true,
+      "entropy": 3.09765625,
+      "top_k_candidates": [
+        "Wirehaired Fox Terrier",
+        "English Setter",
+        "Otterhound",
+        "Cocker Spaniel",
+        "Norfolk Terrier"
+      ],
+      "top_k_probs": [
+        0.252685546875,
+        0.09442138671875,
+        0.09295654296875,
+        0.06591796875,
+        0.04461669921875
+      ]
+    },
+    {
+      "image": "044.Boston_Bull_n02096585_5260.jpg",
+      "true_class": "Boston Bull",
+      "clip_top1": "Staffordshire Bullterrier",
+      "clip_top1_correct": false,
+      "prediction": "Staffordshire Bullterrier",
+      "correct": false,
+      "used_lvlm": false,
+      "entropy": NaN,
+      "top_k_candidates": [
+        "Staffordshire Bullterrier",
+        "American Staffordshire Terrier",
+        "French Bulldog",
+        "Boxer",
+        "Toy Terrier"
+      ],
+      "top_k_probs": [
+        0.591796875,
+        0.297607421875,
+        0.09661865234375,
+        0.002918243408203125,
+        0.0021343231201171875
+      ]
+    },
+    {
+      "image": "045.Miniature_Schnauzer_n02097047_724.jpg",
+      "true_class": "Miniature Schnauzer",
+      "clip_top1": "Affenpinscher",
+      "clip_top1_correct": false,
+      "prediction": "Standard Schnauzer",
+      "correct": false,
+      "used_lvlm": true,
+      "entropy": 1.91015625,
+      "top_k_candidates": [
+        "Affenpinscher",
+        "Standard Schnauzer",
+        "Scotch Terrier",
+        "Australian Terrier",
+        "Briard"
+      ],
+      "top_k_probs": [
+        0.5263671875,
+        0.133056640625,
+        0.0648193359375,
+        0.038726806640625,
+        0.038116455078125
+      ]
+    },
+    {
+      "image": "046.Giant_Schnauzer_n02097130_5907.jpg",
+      "true_class": "Giant Schnauzer",
+      "clip_top1": "Kerry Blue Terrier",
+      "clip_top1_correct": false,
+      "prediction": "Kerry Blue Terrier",
+      "correct": false,
+      "used_lvlm": false,
+      "entropy": NaN,
+      "top_k_candidates": [
+        "Kerry Blue Terrier",
+        "Giant Schnauzer",
+        "Standard Schnauzer",
+        "Bouvier des Flandres",
+        "Affenpinscher"
+      ],
+      "top_k_probs": [
+        0.42626953125,
+        0.376220703125,
+        0.0936279296875,
+        0.025604248046875,
+        0.01678466796875
+      ]
+    },
+    {
+      "image": "047.Standard_Schnauzer_n02097209_2194.jpg",
+      "true_class": "Standard Schnauzer",
+      "clip_top1": "Standard Schnauzer",
+      "clip_top1_correct": true,
+      "prediction": "Standard Schnauzer",
+      "correct": true,
+      "used_lvlm": false,
+      "entropy": NaN,
+      "top_k_candidates": [
+        "Standard Schnauzer",
+        "Miniature Schnauzer",
+        "Irish Wolfhound",
+        "Scottish Deerhound",
+        "Scotch Terrier"
+      ],
+      "top_k_probs": [
+        0.7548828125,
+        0.08209228515625,
+        0.040008544921875,
+        0.03643798828125,
+        0.0220947265625
+      ]
+    },
+    {
+      "image": "048.Scotch_Terrier_n02097298_2443.jpg",
+      "true_class": "Scotch Terrier",
+      "clip_top1": "Standard Schnauzer",
+      "clip_top1_correct": false,
+      "prediction": "Scotch Terrier",
+      "correct": true,
+      "used_lvlm": true,
+      "entropy": 1.8388671875,
+      "top_k_candidates": [
+        "Standard Schnauzer",
+        "Giant Schnauzer",
+        "Kerry Blue Terrier",
+        "Scotch Terrier",
+        "Wirehaired Fox Terrier"
+      ],
+      "top_k_probs": [
+        0.4267578125,
+        0.2178955078125,
+        0.1407470703125,
+        0.07183837890625,
+        0.0277099609375
+      ]
+    },
+    {
+      "image": "049.Tibetan_Terrier_n02097474_5841.jpg",
+      "true_class": "Tibetan Terrier",
+      "clip_top1": "Soft-coated Wheaten Terrier",
+      "clip_top1_correct": false,
+      "prediction": "Maltese Dog",
+      "correct": false,
+      "used_lvlm": true,
+      "entropy": 2.05859375,
+      "top_k_candidates": [
+        "Soft-coated Wheaten Terrier",
+        "Sealyham Terrier",
+        "Maltese Dog",
+        "Wirehaired Fox Terrier",
+        "Tibetan Terrier"
+      ],
+      "top_k_probs": [
+        0.336669921875,
+        0.3017578125,
+        0.062255859375,
+        0.050811767578125,
+        0.04925537109375
+      ]
+    },
+    {
+      "image": "050.Silky_Terrier_n02097658_2329.jpg",
+      "true_class": "Silky Terrier",
+      "clip_top1": "Silky Terrier",
+      "clip_top1_correct": true,
+      "prediction": "Silky Terrier",
+      "correct": true,
+      "used_lvlm": false,
+      "entropy": NaN,
+      "top_k_candidates": [
+        "Silky Terrier",
+        "Australian Terrier",
+        "Yorkshire Terrier",
+        "Norwich Terrier",
+        "Wirehaired Fox Terrier"
+      ],
+      "top_k_probs": [
+        0.6416015625,
+        0.164794921875,
+        0.10150146484375,
+        0.041015625,
+        0.0209503173828125
+      ]
+    },
+    {
+      "image": "052.West_Highland_White_Terrier_n02098286_1632.jpg",
+      "true_class": "West Highland White Terrier",
+      "clip_top1": "Eskimo Dog",
+      "clip_top1_correct": false,
+      "prediction": "Maltese Dog",
+      "correct": false,
+      "used_lvlm": true,
+      "entropy": 1.5478515625,
+      "top_k_candidates": [
+        "Eskimo Dog",
+        "Samoyed",
+        "Pekinese",
+        "Maltese Dog",
+        "Bouvier des Flandres"
+      ],
+      "top_k_probs": [
+        0.65185546875,
+        0.12060546875,
+        0.0472412109375,
+        0.032989501953125,
+        0.02197265625
+      ]
+    },
+    {
+      "image": "053.Lhasa_n02098413_3033.jpg",
+      "true_class": "Lhasa",
+      "clip_top1": "Shih-Tzu",
+      "clip_top1_correct": false,
+      "prediction": "Shih-Tzu",
+      "correct": false,
+      "used_lvlm": false,
+      "entropy": NaN,
+      "top_k_candidates": [
+        "Shih-Tzu",
+        "Maltese Dog",
+        "Tibetan Terrier",
+        "Pekinese",
+        "Affenpinscher"
+      ],
+      "top_k_probs": [
+        0.53857421875,
+        0.147216796875,
+        0.12396240234375,
+        0.0965576171875,
+        0.023284912109375
+      ]
+    },
+    {
+      "image": "056.Golden_Retriever_n02099601_3360.jpg",
+      "true_class": "Golden Retriever",
+      "clip_top1": "Golden Retriever",
+      "clip_top1_correct": true,
+      "prediction": "Golden Retriever",
+      "correct": true,
+      "used_lvlm": true,
+      "entropy": 2.078125,
+      "top_k_candidates": [
+        "Golden Retriever",
+        "Curly-coater Retriever",
+        "Kuvasz",
+        "Labrador Retriever",
+        "Leonberg"
+      ],
+      "top_k_probs": [
+        0.4423828125,
+        0.1602783203125,
+        0.11907958984375,
+        0.07452392578125,
+        0.038055419921875
+      ]
+    },
+    {
+      "image": "057.Labrador_Retriever_n02099712_3613.jpg",
+      "true_class": "Labrador Retriever",
+      "clip_top1": "Labrador Retriever",
+      "clip_top1_correct": true,
+      "prediction": "Labrador Retriever",
+      "correct": true,
+      "used_lvlm": true,
+      "entropy": 2.162109375,
+      "top_k_candidates": [
+        "Labrador Retriever",
+        "Black-and-tan Coonhound",
+        "Flat-coated Retriever",
+        "German Short-haired Pointer",
+        "Weimaraner"
+      ],
+      "top_k_probs": [
+        0.291015625,
+        0.206298828125,
+        0.146240234375,
+        0.131103515625,
+        0.049774169921875
+      ]
+    },
+    {
+      "image": "058.Chesapeake_Bay_Retriever_n02099849_513.jpg",
+      "true_class": "Chesapeake Bay Retriever",
+      "clip_top1": "Chesapeake Bay Retriever",
+      "clip_top1_correct": true,
+      "prediction": "Chesapeake Bay Retriever",
+      "correct": true,
+      "used_lvlm": true,
+      "entropy": 1.751953125,
+      "top_k_candidates": [
+        "Chesapeake Bay Retriever",
+        "Weimaraner",
+        "German Short-haired Pointer",
+        "Labrador Retriever",
+        "Black-and-tan Coonhound"
+      ],
+      "top_k_probs": [
+        0.6162109375,
+        0.084716796875,
+        0.0736083984375,
+        0.04608154296875,
+        0.0221099853515625
+      ]
+    },
+    {
+      "image": "060.Vizsla_n02100583_6521.jpg",
+      "true_class": "Vizsla",
+      "clip_top1": "Bloodhound",
+      "clip_top1_correct": false,
+      "prediction": "Bloodhound",
+      "correct": false,
+      "used_lvlm": false,
+      "entropy": NaN,
+      "top_k_candidates": [
+        "Bloodhound",
+        "Black-and-tan Coonhound",
+        "Chesapeake Bay Retriever",
+        "Vizsla",
+        "Rhodesian Ridgeback"
+      ],
+      "top_k_probs": [
+        0.261962890625,
+        0.2423095703125,
+        0.154052734375,
+        0.1402587890625,
+        0.04278564453125
+      ]
+    },
+    {
+      "image": "061.English_Setter_n02100735_3595.jpg",
+      "true_class": "English Setter",
+      "clip_top1": "English Setter",
+      "clip_top1_correct": true,
+      "prediction": "English Setter",
+      "correct": true,
+      "used_lvlm": false,
+      "entropy": NaN,
+      "top_k_candidates": [
+        "English Setter",
+        "Welsh Springer Spaniel",
+        "Irish Setter",
+        "Curly-coater Retriever",
+        "Blenheim Spaniel"
+      ],
+      "top_k_probs": [
+        0.72216796875,
+        0.1356201171875,
+        0.07611083984375,
+        0.01522064208984375,
+        0.008148193359375
+      ]
+    },
+    {
+      "image": "062.Irish_Setter_n02100877_5286.jpg",
+      "true_class": "Irish Setter",
+      "clip_top1": "Sussex Spaniel",
+      "clip_top1_correct": false,
+      "prediction": "Irish Setter",
+      "correct": true,
+      "used_lvlm": true,
+      "entropy": 2.177734375,
+      "top_k_candidates": [
+        "Sussex Spaniel",
+        "Irish Setter",
+        "Afghan Hound",
+        "Blenheim Spaniel",
+        "Flat-coated Retriever"
+      ],
+      "top_k_probs": [
+        0.337646484375,
+        0.1923828125,
+        0.130126953125,
+        0.11846923828125,
+        0.0350341796875
+      ]
+    },
+    {
+      "image": "063.Gordon_Setter_n02101006_2540.jpg",
+      "true_class": "Gordon Setter",
+      "clip_top1": "Gordon Setter",
+      "clip_top1_correct": true,
+      "prediction": "Gordon Setter",
+      "correct": true,
+      "used_lvlm": false,
+      "entropy": NaN,
+      "top_k_candidates": [
+        "Gordon Setter",
+        "Cocker Spaniel",
+        "Blenheim Spaniel",
+        "Flat-coated Retriever",
+        "Curly-coater Retriever"
+      ],
+      "top_k_probs": [
+        0.3173828125,
+        0.2471923828125,
+        0.2049560546875,
+        0.07659912109375,
+        0.0697021484375
+      ]
+    },
+    {
+      "image": "064.Brittany_n02101388_4229.jpg",
+      "true_class": "Brittany",
+      "clip_top1": "Borzoi",
+      "clip_top1_correct": false,
+      "prediction": "Borzoi",
+      "correct": false,
+      "used_lvlm": false,
+      "entropy": NaN,
+      "top_k_candidates": [
+        "Borzoi",
+        "Saluki",
+        "Blenheim Spaniel",
+        "Collie",
+        "Ibizian Hound"
+      ],
+      "top_k_probs": [
+        0.91650390625,
+        0.0323486328125,
+        0.0173187255859375,
+        0.01050567626953125,
+        0.00637054443359375
+      ]
+    },
+    {
+      "image": "065.Clumber_n02101556_4514.jpg",
+      "true_class": "Clumber",
+      "clip_top1": "Blenheim Spaniel",
+      "clip_top1_correct": false,
+      "prediction": "Sussex Spaniel",
+      "correct": false,
+      "used_lvlm": true,
+      "entropy": 3.03125,
+      "top_k_candidates": [
+        "Blenheim Spaniel",
+        "English Setter",
+        "Welsh Springer Spaniel",
+        "Sussex Spaniel",
+        "Wirehaired Fox Terrier"
+      ],
+      "top_k_probs": [
+        0.289794921875,
+        0.09259033203125,
+        0.08978271484375,
+        0.04730224609375,
+        0.04443359375
+      ]
+    },
+    {
+      "image": "066.English_Springer_Spaniel_n02102040_5096.jpg",
+      "true_class": "English Springer Spaniel",
+      "clip_top1": "English Springer Spaniel",
+      "clip_top1_correct": true,
+      "prediction": "English Springer Spaniel",
+      "correct": true,
+      "used_lvlm": false,
+      "entropy": NaN,
+      "top_k_candidates": [
+        "English Springer Spaniel",
+        "Blenheim Spaniel",
+        "Welsh Springer Spaniel",
+        "Sussex Spaniel",
+        "English Setter"
+      ],
+      "top_k_probs": [
+        0.5263671875,
+        0.244873046875,
+        0.10699462890625,
+        0.0250091552734375,
+        0.0250091552734375
+      ]
+    },
+    {
+      "image": "067.Welsh_Springer_Spaniel_n02102177_1128.jpg",
+      "true_class": "Welsh Springer Spaniel",
+      "clip_top1": "Welsh Springer Spaniel",
+      "clip_top1_correct": true,
+      "prediction": "Welsh Springer Spaniel",
+      "correct": true,
+      "used_lvlm": false,
+      "entropy": NaN,
+      "top_k_candidates": [
+        "Welsh Springer Spaniel",
+        "Blenheim Spaniel",
+        "Cocker Spaniel",
+        "English Setter",
+        "Japanese Spaniel"
+      ],
+      "top_k_probs": [
+        0.35009765625,
+        0.3447265625,
+        0.1505126953125,
+        0.0504150390625,
+        0.016632080078125
+      ]
+    },
+    {
+      "image": "068.Cocker_Spaniel_n02102318_6612.jpg",
+      "true_class": "Cocker Spaniel",
+      "clip_top1": "Irish Water Spaniel",
+      "clip_top1_correct": false,
+      "prediction": "Sussex Spaniel",
+      "correct": false,
+      "used_lvlm": true,
+      "entropy": 2.21875,
+      "top_k_candidates": [
+        "Irish Water Spaniel",
+        "Curly-coater Retriever",
+        "Flat-coated Retriever",
+        "Irish Setter",
+        "Sussex Spaniel"
+      ],
+      "top_k_probs": [
+        0.32470703125,
+        0.206298828125,
+        0.158203125,
+        0.06390380859375,
+        0.03875732421875
+      ]
+    },
+    {
+      "image": "069.Sussex_Spaniel_n02102480_5703.jpg",
+      "true_class": "Sussex Spaniel",
+      "clip_top1": "Airedale",
+      "clip_top1_correct": false,
+      "prediction": "Airedale",
+      "correct": false,
+      "used_lvlm": false,
+      "entropy": NaN,
+      "top_k_candidates": [
+        "Airedale",
+        "Lakeland Terrier",
+        "Otterhound",
+        "Irish Terrier",
+        "Soft-coated Wheaten Terrier"
+      ],
+      "top_k_probs": [
+        0.47900390625,
+        0.1507568359375,
+        0.10357666015625,
+        0.0648193359375,
+        0.048187255859375
+      ]
+    },
+    {
+      "image": "070.Irish_Water_Spaniel_n02102973_2642.jpg",
+      "true_class": "Irish Water Spaniel",
+      "clip_top1": "Miniature Poodle",
+      "clip_top1_correct": false,
+      "prediction": "Miniature Poodle",
+      "correct": false,
+      "used_lvlm": false,
+      "entropy": NaN,
+      "top_k_candidates": [
+        "Miniature Poodle",
+        "Irish Water Spaniel",
+        "Standard Poodle",
+        "Curly-coater Retriever",
+        "Toy Poodle"
+      ],
+      "top_k_probs": [
+        0.28173828125,
+        0.25244140625,
+        0.2159423828125,
+        0.10198974609375,
+        0.088623046875
+      ]
+    },
+    {
+      "image": "071.Kuvasz_n02104029_662.jpg",
+      "true_class": "Kuvasz",
+      "clip_top1": "Kuvasz",
+      "clip_top1_correct": true,
+      "prediction": "Kuvasz",
+      "correct": true,
+      "used_lvlm": false,
+      "entropy": NaN,
+      "top_k_candidates": [
+        "Kuvasz",
+        "Great Pyrenees",
+        "Curly-coater Retriever",
+        "Eskimo Dog",
+        "Komondor"
+      ],
+      "top_k_probs": [
+        0.60205078125,
+        0.23583984375,
+        0.07080078125,
+        0.023712158203125,
+        0.01483917236328125
+      ]
+    },
+    {
+      "image": "072.Schipperke_n02104365_6140.jpg",
+      "true_class": "Schipperke",
+      "clip_top1": "Toy Terrier",
+      "clip_top1_correct": false,
+      "prediction": "Toy Terrier",
+      "correct": false,
+      "used_lvlm": false,
+      "entropy": NaN,
+      "top_k_candidates": [
+        "Toy Terrier",
+        "Miniature Pinscher",
+        "Schipperke",
+        "Kelpie",
+        "Chihuaha"
+      ],
+      "top_k_probs": [
+        0.74951171875,
+        0.11865234375,
+        0.051025390625,
+        0.024871826171875,
+        0.0143890380859375
+      ]
+    },
+    {
+      "image": "073.Groenendael_n02105056_7068.jpg",
+      "true_class": "Groenendael",
+      "clip_top1": "Schipperke",
+      "clip_top1_correct": false,
+      "prediction": "Schipperke",
+      "correct": false,
+      "used_lvlm": true,
+      "entropy": 1.1357421875,
+      "top_k_candidates": [
+        "Schipperke",
+        "Flat-coated Retriever",
+        "Scotch Terrier",
+        "German Shepard",
+        "Border Collie"
+      ],
+      "top_k_probs": [
+        0.802734375,
+        0.0316162109375,
+        0.02703857421875,
+        0.0224151611328125,
+        0.009490966796875
+      ]
+    },
+    {
+      "image": "074.Malinois_n02105162_6106.jpg",
+      "true_class": "Malinois",
+      "clip_top1": "Malinois",
+      "clip_top1_correct": true,
+      "prediction": "Malinois",
+      "correct": true,
+      "used_lvlm": false,
+      "entropy": NaN,
+      "top_k_candidates": [
+        "Malinois",
+        "German Shepard",
+        "Norwegian Elkhound",
+        "Brabancon Griffon",
+        "Dingo"
+      ],
+      "top_k_probs": [
+        0.452392578125,
+        0.363525390625,
+        0.08905029296875,
+        0.0259246826171875,
+        0.015716552734375
+      ]
+    },
+    {
+      "image": "075.Briard_n02105251_2591.jpg",
+      "true_class": "Briard",
+      "clip_top1": "Standard Schnauzer",
+      "clip_top1_correct": false,
+      "prediction": "Standard Schnauzer",
+      "correct": false,
+      "used_lvlm": false,
+      "entropy": NaN,
+      "top_k_candidates": [
+        "Standard Schnauzer",
+        "Briard",
+        "Tibetan Terrier",
+        "Scottish Deerhound",
+        "Irish Wolfhound"
+      ],
+      "top_k_probs": [
+        0.427490234375,
+        0.1572265625,
+        0.104736328125,
+        0.098388671875,
+        0.098388671875
+      ]
+    },
+    {
+      "image": "076.Kelpie_n02105412_5288.jpg",
+      "true_class": "Kelpie",
+      "clip_top1": "Kelpie",
+      "clip_top1_correct": true,
+      "prediction": "Kelpie",
+      "correct": true,
+      "used_lvlm": false,
+      "entropy": NaN,
+      "top_k_candidates": [
+        "Kelpie",
+        "EntleBucher",
+        "Black-and-tan Coonhound",
+        "Miniature Pinscher",
+        "Collie"
+      ],
+      "top_k_probs": [
+        0.19384765625,
+        0.131103515625,
+        0.10052490234375,
+        0.07708740234375,
+        0.056396484375
+      ]
+    },
+    {
+      "image": "077.Komondor_n02105505_3933.jpg",
+      "true_class": "Komondor",
+      "clip_top1": "Afghan Hound",
+      "clip_top1_correct": false,
+      "prediction": "Afghan Hound",
+      "correct": false,
+      "used_lvlm": false,
+      "entropy": NaN,
+      "top_k_candidates": [
+        "Afghan Hound",
+        "Komondor",
+        "Briard",
+        "Otterhound",
+        "Old English Sheepdog"
+      ],
+      "top_k_probs": [
+        0.5341796875,
+        0.429443359375,
+        0.012969970703125,
+        0.011444091796875,
+        0.004695892333984375
+      ]
+    },
+    {
+      "image": "078.Old_English_Sheepdog_n02105641_3531.jpg",
+      "true_class": "Old English Sheepdog",
+      "clip_top1": "Old English Sheepdog",
+      "clip_top1_correct": true,
+      "prediction": "Old English Sheepdog",
+      "correct": true,
+      "used_lvlm": false,
+      "entropy": NaN,
+      "top_k_candidates": [
+        "Old English Sheepdog",
+        "Soft-coated Wheaten Terrier",
+        "Komondor",
+        "Sealyham Terrier",
+        "Tibetan Terrier"
+      ],
+      "top_k_probs": [
+        0.28173828125,
+        0.12115478515625,
+        0.10687255859375,
+        0.10687255859375,
+        0.08453369140625
+      ]
+    },
+    {
+      "image": "079.Shetland_Sheepdog_n02105855_5719.jpg",
+      "true_class": "Shetland Sheepdog",
+      "clip_top1": "Shetland Sheepdog",
+      "clip_top1_correct": true,
+      "prediction": "Shetland Sheepdog",
+      "correct": true,
+      "used_lvlm": false,
+      "entropy": NaN,
+      "top_k_candidates": [
+        "Shetland Sheepdog",
+        "Collie",
+        "Australian Terrier",
+        "Borzoi",
+        "Afghan Hound"
+      ],
+      "top_k_probs": [
+        0.7705078125,
+        0.062255859375,
+        0.0477294921875,
+        0.04278564453125,
+        0.0240020751953125
+      ]
+    },
+    {
+      "image": "080.Collie_n02106030_10057.jpg",
+      "true_class": "Collie",
+      "clip_top1": "Shetland Sheepdog",
+      "clip_top1_correct": false,
+      "prediction": "Shetland Sheepdog",
+      "correct": false,
+      "used_lvlm": false,
+      "entropy": NaN,
+      "top_k_candidates": [
+        "Shetland Sheepdog",
+        "Collie",
+        "Borzoi",
+        "Malamute",
+        "Afghan Hound"
+      ],
+      "top_k_probs": [
+        0.8740234375,
+        0.050872802734375,
+        0.0145721435546875,
+        0.00897979736328125,
+        0.00843048095703125
+      ]
+    },
+    {
+      "image": "081.Border_Collie_n02106166_3882.jpg",
+      "true_class": "Border Collie",
+      "clip_top1": "Collie",
+      "clip_top1_correct": false,
+      "prediction": "Collie",
+      "correct": false,
+      "used_lvlm": false,
+      "entropy": NaN,
+      "top_k_candidates": [
+        "Collie",
+        "Border Collie",
+        "Shetland Sheepdog",
+        "Japanese Spaniel",
+        "Eskimo Dog"
+      ],
+      "top_k_probs": [
+        0.411865234375,
+        0.386962890625,
+        0.0738525390625,
+        0.034881591796875,
+        0.0271759033203125
+      ]
+    },
+    {
+      "image": "082.Bouvier_des_Flandres_n02106382_1151.jpg",
+      "true_class": "Bouvier des Flandres",
+      "clip_top1": "Bouvier des Flandres",
+      "clip_top1_correct": true,
+      "prediction": "Bouvier des Flandres",
+      "correct": true,
+      "used_lvlm": false,
+      "entropy": NaN,
+      "top_k_candidates": [
+        "Bouvier des Flandres",
+        "Kerry Blue Terrier",
+        "Giant Schnauzer",
+        "Briard",
+        "Standard Poodle"
+      ],
+      "top_k_probs": [
+        0.365966796875,
+        0.263427734375,
+        0.1549072265625,
+        0.05029296875,
+        0.0282135009765625
+      ]
+    },
+    {
+      "image": "083.Rottweiler_n02106550_2197.jpg",
+      "true_class": "Rottweiler",
+      "clip_top1": "Rottweiler",
+      "clip_top1_correct": true,
+      "prediction": "Rottweiler",
+      "correct": true,
+      "used_lvlm": true,
+      "entropy": 1.9609375,
+      "top_k_candidates": [
+        "Rottweiler",
+        "Black-and-tan Coonhound",
+        "Gordon Setter",
+        "Greater Swiss Mountain Dog",
+        "Bernese Mountain Dog"
+      ],
+      "top_k_probs": [
+        0.32958984375,
+        0.291015625,
+        0.1632080078125,
+        0.03875732421875,
+        0.031646728515625
+      ]
+    },
+    {
+      "image": "084.German_Shepard_n02106662_9625.jpg",
+      "true_class": "German Shepard",
+      "clip_top1": "German Shepard",
+      "clip_top1_correct": true,
+      "prediction": "German Shepard",
+      "correct": true,
+      "used_lvlm": true,
+      "entropy": 1.388671875,
+      "top_k_candidates": [
+        "German Shepard",
+        "Norwegian Elkhound",
+        "Leonberg",
+        "Malinois",
+        "Dingo"
+      ],
+      "top_k_probs": [
+        0.5859375,
+        0.2442626953125,
+        0.062744140625,
+        0.0213470458984375,
+        0.0163726806640625
+      ]
+    },
+    {
+      "image": "085.Doberman_n02107142_4763.jpg",
+      "true_class": "Doberman",
+      "clip_top1": "Mexican Hairless",
+      "clip_top1_correct": false,
+      "prediction": "Kelpie",
+      "correct": false,
+      "used_lvlm": true,
+      "entropy": 3.076171875,
+      "top_k_candidates": [
+        "Mexican Hairless",
+        "Kelpie",
+        "Whippet",
+        "Italian Greyhound",
+        "German Short-haired Pointer"
+      ],
+      "top_k_probs": [
+        0.1961669921875,
+        0.1246337890625,
+        0.064697265625,
+        0.05889892578125,
+        0.0579833984375
+      ]
+    },
+    {
+      "image": "086.Miniature_Pinscher_n02107312_3227.jpg",
+      "true_class": "Miniature Pinscher",
+      "clip_top1": "Miniature Pinscher",
+      "clip_top1_correct": true,
+      "prediction": "Miniature Pinscher",
+      "correct": true,
+      "used_lvlm": false,
+      "entropy": NaN,
+      "top_k_candidates": [
+        "Miniature Pinscher",
+        "Toy Terrier",
+        "Doberman",
+        "Rottweiler",
+        "Kelpie"
+      ],
+      "top_k_probs": [
+        0.90869140625,
+        0.055450439453125,
+        0.00963592529296875,
+        0.0089111328125,
+        0.004695892333984375
+      ]
+    },
+    {
+      "image": "087.Greater_Swiss_Mountain_Dog_n02107574_2436.jpg",
+      "true_class": "Greater Swiss Mountain Dog",
+      "clip_top1": "Greater Swiss Mountain Dog",
+      "clip_top1_correct": true,
+      "prediction": "Greater Swiss Mountain Dog",
+      "correct": true,
+      "used_lvlm": false,
+      "entropy": NaN,
+      "top_k_candidates": [
+        "Greater Swiss Mountain Dog",
+        "EntleBucher",
+        "Black-and-tan Coonhound",
+        "Rottweiler",
+        "Bernese Mountain Dog"
+      ],
+      "top_k_probs": [
+        0.66015625,
+        0.30224609375,
+        0.01172637939453125,
+        0.0098724365234375,
+        0.007568359375
+      ]
+    },
+    {
+      "image": "088.Bernese_Mountain_Dog_n02107683_6301.jpg",
+      "true_class": "Bernese Mountain Dog",
+      "clip_top1": "Gordon Setter",
+      "clip_top1_correct": false,
+      "prediction": "Bernese Mountain Dog",
+      "correct": true,
+      "used_lvlm": true,
+      "entropy": 1.5439453125,
+      "top_k_candidates": [
+        "Gordon Setter",
+        "Bernese Mountain Dog",
+        "Greater Swiss Mountain Dog",
+        "Curly-coater Retriever",
+        "Irish Setter"
+      ],
+      "top_k_probs": [
+        0.4462890625,
+        0.3642578125,
+        0.06634521484375,
+        0.0211944580078125,
+        0.0160064697265625
+      ]
+    },
+    {
+      "image": "089.Appenzeller_n02107908_7236.jpg",
+      "true_class": "Appenzeller",
+      "clip_top1": "Miniature Pinscher",
+      "clip_top1_correct": false,
+      "prediction": "Miniature Pinscher",
+      "correct": false,
+      "used_lvlm": false,
+      "entropy": NaN,
+      "top_k_candidates": [
+        "Miniature Pinscher",
+        "EntleBucher",
+        "Greater Swiss Mountain Dog",
+        "Toy Terrier",
+        "Basenji"
+      ],
+      "top_k_probs": [
+        0.426513671875,
+        0.30224609375,
+        0.1044921875,
+        0.03668212890625,
+        0.018157958984375
+      ]
+    },
+    {
+      "image": "090.EntleBucher_n02108000_716.jpg",
+      "true_class": "EntleBucher",
+      "clip_top1": "EntleBucher",
+      "clip_top1_correct": true,
+      "prediction": "EntleBucher",
+      "correct": true,
+      "used_lvlm": false,
+      "entropy": NaN,
+      "top_k_candidates": [
+        "EntleBucher",
+        "Greater Swiss Mountain Dog",
+        "Walker Hound",
+        "English Foxhound",
+        "Bernese Mountain Dog"
+      ],
+      "top_k_probs": [
+        0.489990234375,
+        0.474853515625,
+        0.008697509765625,
+        0.005115509033203125,
+        0.004878997802734375
+      ]
+    },
+    {
+      "image": "091.Boxer_n02108089_14719.jpg",
+      "true_class": "Boxer",
+      "clip_top1": "Bull Mastiff",
+      "clip_top1_correct": false,
+      "prediction": "Bull Mastiff",
+      "correct": false,
+      "used_lvlm": false,
+      "entropy": NaN,
+      "top_k_candidates": [
+        "Bull Mastiff",
+        "Boxer",
+        "Saint Bernard",
+        "Staffordshire Bullterrier",
+        "Boston Bull"
+      ],
+      "top_k_probs": [
+        0.548828125,
+        0.11328125,
+        0.098388671875,
+        0.0655517578125,
+        0.036773681640625
+      ]
+    },
+    {
+      "image": "092.Bull_Mastiff_n02108422_5221.jpg",
+      "true_class": "Bull Mastiff",
+      "clip_top1": "Bull Mastiff",
+      "clip_top1_correct": true,
+      "prediction": "Bull Mastiff",
+      "correct": true,
+      "used_lvlm": false,
+      "entropy": NaN,
+      "top_k_candidates": [
+        "Bull Mastiff",
+        "Boxer",
+        "Staffordshire Bullterrier",
+        "Bloodhound",
+        "Great Dane"
+      ],
+      "top_k_probs": [
+        0.97509765625,
+        0.0064697265625,
+        0.004177093505859375,
+        0.0031528472900390625,
+        0.0015363693237304688
+      ]
+    },
+    {
+      "image": "093.Tibetan_Mastiff_n02108551_7523.jpg",
+      "true_class": "Tibetan Mastiff",
+      "clip_top1": "Kuvasz",
+      "clip_top1_correct": false,
+      "prediction": "Eskimo Dog",
+      "correct": false,
+      "used_lvlm": true,
+      "entropy": 2.875,
+      "top_k_candidates": [
+        "Kuvasz",
+        "Eskimo Dog",
+        "Maltese Dog",
+        "Collie",
+        "Japanese Spaniel"
+      ],
+      "top_k_probs": [
+        0.259765625,
+        0.1265869140625,
+        0.1065673828125,
+        0.065673828125,
+        0.06365966796875
+      ]
+    },
+    {
+      "image": "094.French_Bulldog_n02108915_7608.jpg",
+      "true_class": "French Bulldog",
+      "clip_top1": "French Bulldog",
+      "clip_top1_correct": true,
+      "prediction": "French Bulldog",
+      "correct": true,
+      "used_lvlm": false,
+      "entropy": NaN,
+      "top_k_candidates": [
+        "French Bulldog",
+        "Staffordshire Bullterrier",
+        "American Staffordshire Terrier",
+        "Sealyham Terrier",
+        "Maltese Dog"
+      ],
+      "top_k_probs": [
+        0.767578125,
+        0.11236572265625,
+        0.038818359375,
+        0.01203155517578125,
+        0.01165771484375
+      ]
+    },
+    {
+      "image": "095.Great_Dane_n02109047_34175.jpg",
+      "true_class": "Great Dane",
+      "clip_top1": "Great Dane",
+      "clip_top1_correct": true,
+      "prediction": "Great Dane",
+      "correct": true,
+      "used_lvlm": false,
+      "entropy": NaN,
+      "top_k_candidates": [
+        "Great Dane",
+        "German Short-haired Pointer",
+        "Weimaraner",
+        "Standard Schnauzer",
+        "Doberman"
+      ],
+      "top_k_probs": [
+        0.54296875,
+        0.1290283203125,
+        0.117431640625,
+        0.0806884765625,
+        0.044586181640625
+      ]
+    },
+    {
+      "image": "096.Saint_Bernard_n02109525_18948.jpg",
+      "true_class": "Saint Bernard",
+      "clip_top1": "Saint Bernard",
+      "clip_top1_correct": true,
+      "prediction": "Saint Bernard",
+      "correct": true,
+      "used_lvlm": true,
+      "entropy": 1.2021484375,
+      "top_k_candidates": [
+        "Saint Bernard",
+        "Bull Mastiff",
+        "Bloodhound",
+        "Basset Hound",
+        "Great Dane"
+      ],
+      "top_k_probs": [
+        0.75146484375,
+        0.06988525390625,
+        0.0535888671875,
+        0.0171356201171875,
+        0.0168609619140625
+      ]
+    },
+    {
+      "image": "097.Eskimo_Dog_n02109961_9973.jpg",
+      "true_class": "Eskimo Dog",
+      "clip_top1": "Kuvasz",
+      "clip_top1_correct": false,
+      "prediction": "Siberian Husky",
+      "correct": false,
+      "used_lvlm": true,
+      "entropy": 2.6953125,
+      "top_k_candidates": [
+        "Kuvasz",
+        "Border Collie",
+        "Collie",
+        "Siberian Husky",
+        "Eskimo Dog"
+      ],
+      "top_k_probs": [
+        0.1470947265625,
+        0.140380859375,
+        0.1339111328125,
+        0.1339111328125,
+        0.10595703125
+      ]
+    },
+    {
+      "image": "098.Malamute_n02110063_12514.jpg",
+      "true_class": "Malamute",
+      "clip_top1": "Newfoundland",
+      "clip_top1_correct": false,
+      "prediction": "Newfoundland",
+      "correct": false,
+      "used_lvlm": false,
+      "entropy": 0.720703125,
+      "top_k_candidates": [
+        "Newfoundland",
+        "Eskimo Dog",
+        "Siberian Husky",
+        "Greater Swiss Mountain Dog",
+        "Norwegian Elkhound"
+      ],
+      "top_k_probs": [
+        0.86962890625,
+        0.033721923828125,
+        0.0201263427734375,
+        0.0164337158203125,
+        0.01129150390625
+      ]
+    },
+    {
+      "image": "099.Siberian_Husky_n02110185_12380.jpg",
+      "true_class": "Siberian Husky",
+      "clip_top1": "Siberian Husky",
+      "clip_top1_correct": true,
+      "prediction": "Siberian Husky",
+      "correct": true,
+      "used_lvlm": true,
+      "entropy": 1.056640625,
+      "top_k_candidates": [
+        "Siberian Husky",
+        "Malamute",
+        "Eskimo Dog",
+        "Dingo",
+        "Norwegian Elkhound"
+      ],
+      "top_k_probs": [
+        0.76171875,
+        0.09991455078125,
+        0.0587158203125,
+        0.01120758056640625,
+        0.009735107421875
+      ]
+    },
+    {
+      "image": "100.Affenpinscher_n02110627_10439.jpg",
+      "true_class": "Affenpinscher",
+      "clip_top1": "Brabancon Griffon",
+      "clip_top1_correct": false,
+      "prediction": "Affenpinscher",
+      "correct": true,
+      "used_lvlm": true,
+      "entropy": 2.04296875,
+      "top_k_candidates": [
+        "Brabancon Griffon",
+        "Affenpinscher",
+        "Tibetan Terrier",
+        "Briard",
+        "Japanese Spaniel"
+      ],
+      "top_k_probs": [
+        0.41162109375,
+        0.241943359375,
+        0.09478759765625,
+        0.0499267578125,
+        0.033782958984375
+      ]
+    },
+    {
+      "image": "101.Basenji_n02110806_4876.jpg",
+      "true_class": "Basenji",
+      "clip_top1": "Basenji",
+      "clip_top1_correct": true,
+      "prediction": "Basenji",
+      "correct": true,
+      "used_lvlm": true,
+      "entropy": 2.0,
+      "top_k_candidates": [
+        "Basenji",
+        "Walker Hound",
+        "Miniature Pinscher",
+        "Toy Terrier",
+        "EntleBucher"
+      ],
+      "top_k_probs": [
+        0.453369140625,
+        0.16943359375,
+        0.09356689453125,
+        0.06427001953125,
+        0.03778076171875
+      ]
+    },
+    {
+      "image": "102.Pug_n02110958_1975.jpg",
+      "true_class": "Pug",
+      "clip_top1": "Pug",
+      "clip_top1_correct": true,
+      "prediction": "Pug",
+      "correct": true,
+      "used_lvlm": false,
+      "entropy": NaN,
+      "top_k_candidates": [
+        "Pug",
+        "French Bulldog",
+        "Bull Mastiff",
+        "Pekinese",
+        "Norwegian Elkhound"
+      ],
+      "top_k_probs": [
+        0.44580078125,
+        0.43212890625,
+        0.061279296875,
+        0.0152587890625,
+        0.006561279296875
+      ]
+    },
+    {
+      "image": "103.Leonberg_n02111129_1197.jpg",
+      "true_class": "Leonberg",
+      "clip_top1": "Brabancon Griffon",
+      "clip_top1_correct": false,
+      "prediction": "Brabancon Griffon",
+      "correct": false,
+      "used_lvlm": false,
+      "entropy": NaN,
+      "top_k_candidates": [
+        "Brabancon Griffon",
+        "Bull Mastiff",
+        "Pekinese",
+        "Saint Bernard",
+        "Norwegian Elkhound"
+      ],
+      "top_k_probs": [
+        0.29443359375,
+        0.16259765625,
+        0.150390625,
+        0.08843994140625,
+        0.07562255859375
+      ]
+    },
+    {
+      "image": "104.Newfoundland_n02111277_8856.jpg",
+      "true_class": "Newfoundland",
+      "clip_top1": "Giant Schnauzer",
+      "clip_top1_correct": false,
+      "prediction": "Giant Schnauzer",
+      "correct": false,
+      "used_lvlm": false,
+      "entropy": NaN,
+      "top_k_candidates": [
+        "Giant Schnauzer",
+        "Flat-coated Retriever",
+        "Bouvier des Flandres",
+        "Briard",
+        "Standard Schnauzer"
+      ],
+      "top_k_probs": [
+        0.440185546875,
+        0.17236328125,
+        0.13427734375,
+        0.0814208984375,
+        0.044952392578125
+      ]
+    },
+    {
+      "image": "105.Great_Pyrenees_n02111500_5052.jpg",
+      "true_class": "Great Pyrenees",
+      "clip_top1": "Maltese Dog",
+      "clip_top1_correct": false,
+      "prediction": "Eskimo Dog",
+      "correct": false,
+      "used_lvlm": true,
+      "entropy": 3.40625,
+      "top_k_candidates": [
+        "Maltese Dog",
+        "Japanese Spaniel",
+        "Eskimo Dog",
+        "Miniature Poodle",
+        "Staffordshire Bullterrier"
+      ],
+      "top_k_probs": [
+        0.199951171875,
+        0.16845703125,
+        0.03875732421875,
+        0.038177490234375,
+        0.037567138671875
+      ]
+    },
+    {
+      "image": "106.Samoyed_n02111889_6592.jpg",
+      "true_class": "Samoyed",
+      "clip_top1": "Eskimo Dog",
+      "clip_top1_correct": false,
+      "prediction": "Samoyed",
+      "correct": true,
+      "used_lvlm": true,
+      "entropy": 2.830078125,
+      "top_k_candidates": [
+        "Eskimo Dog",
+        "Keeshond",
+        "West Highland White Terrier",
+        "Samoyed",
+        "Norwich Terrier"
+      ],
+      "top_k_probs": [
+        0.36083984375,
+        0.0926513671875,
+        0.06268310546875,
+        0.056182861328125,
+        0.0430908203125
+      ]
+    },
+    {
+      "image": "107.Pomeranian_n02112018_1577.jpg",
+      "true_class": "Pomeranian",
+      "clip_top1": "Pomeranian",
+      "clip_top1_correct": true,
+      "prediction": "Pomeranian",
+      "correct": true,
+      "used_lvlm": true,
+      "entropy": 2.7421875,
+      "top_k_candidates": [
+        "Pomeranian",
+        "Shetland Sheepdog",
+        "Keeshond",
+        "Brabancon Griffon",
+        "Schipperke"
+      ],
+      "top_k_probs": [
+        0.190185546875,
+        0.1678466796875,
+        0.10504150390625,
+        0.10345458984375,
+        0.101806640625
+      ]
+    },
+    {
+      "image": "108.Chow_n02112137_14448.jpg",
+      "true_class": "Chow",
+      "clip_top1": "Pomeranian",
+      "clip_top1_correct": false,
+      "prediction": "Pomeranian",
+      "correct": false,
+      "used_lvlm": false,
+      "entropy": NaN,
+      "top_k_candidates": [
+        "Pomeranian",
+        "Tibetan Mastiff",
+        "Norwich Terrier",
+        "Keeshond",
+        "Pekinese"
+      ],
+      "top_k_probs": [
+        0.309814453125,
+        0.13330078125,
+        0.10711669921875,
+        0.09454345703125,
+        0.08740234375
+      ]
+    },
+    {
+      "image": "109.Keeshond_n02112350_7087.jpg",
+      "true_class": "Keeshond",
+      "clip_top1": "Keeshond",
+      "clip_top1_correct": true,
+      "prediction": "Keeshond",
+      "correct": true,
+      "used_lvlm": false,
+      "entropy": NaN,
+      "top_k_candidates": [
+        "Keeshond",
+        "Eskimo Dog",
+        "Schipperke",
+        "Norwegian Elkhound",
+        "Pomeranian"
+      ],
+      "top_k_probs": [
+        0.95458984375,
+        0.0172119140625,
+        0.012786865234375,
+        0.00567626953125,
+        0.00240325927734375
+      ]
+    },
+    {
+      "image": "110.Brabancon_Griffon_n02112706_1554.jpg",
+      "true_class": "Brabancon Griffon",
+      "clip_top1": "Brabancon Griffon",
+      "clip_top1_correct": true,
+      "prediction": "Brabancon Griffon",
+      "correct": true,
+      "used_lvlm": false,
+      "entropy": NaN,
+      "top_k_candidates": [
+        "Brabancon Griffon",
+        "Pug",
+        "Border Terrier",
+        "French Bulldog",
+        "Affenpinscher"
+      ],
+      "top_k_probs": [
+        0.9794921875,
+        0.003940582275390625,
+        0.003818511962890625,
+        0.0030689239501953125,
+        0.0024662017822265625
+      ]
+    },
+    {
+      "image": "111.Pembroke_n02113023_6140.jpg",
+      "true_class": "Pembroke",
+      "clip_top1": "German Shepard",
+      "clip_top1_correct": false,
+      "prediction": "German Shepard",
+      "correct": false,
+      "used_lvlm": false,
+      "entropy": NaN,
+      "top_k_candidates": [
+        "German Shepard",
+        "Basenji",
+        "Miniature Pinscher",
+        "Shetland Sheepdog",
+        "Collie"
+      ],
+      "top_k_probs": [
+        0.291748046875,
+        0.0992431640625,
+        0.07147216796875,
+        0.0682373046875,
+        0.0682373046875
+      ]
+    },
+    {
+      "image": "112.Cardigan_n02113186_5833.jpg",
+      "true_class": "Cardigan",
+      "clip_top1": "Basenji",
+      "clip_top1_correct": false,
+      "prediction": "Basenji",
+      "correct": false,
+      "used_lvlm": false,
+      "entropy": NaN,
+      "top_k_candidates": [
+        "Basenji",
+        "Border Collie",
+        "Australian Terrier",
+        "Collie",
+        "Shetland Sheepdog"
+      ],
+      "top_k_probs": [
+        0.7099609375,
+        0.07965087890625,
+        0.05828857421875,
+        0.045379638671875,
+        0.0149688720703125
+      ]
+    },
+    {
+      "image": "113.Toy_Poodle_n02113624_665.jpg",
+      "true_class": "Toy Poodle",
+      "clip_top1": "Toy Poodle",
+      "clip_top1_correct": true,
+      "prediction": "Toy Poodle",
+      "correct": true,
+      "used_lvlm": false,
+      "entropy": NaN,
+      "top_k_candidates": [
+        "Toy Poodle",
+        "Miniature Poodle",
+        "Standard Poodle",
+        "Airedale",
+        "Lakeland Terrier"
+      ],
+      "top_k_probs": [
+        0.76904296875,
+        0.1944580078125,
+        0.0124359130859375,
+        0.0059661865234375,
+        0.00551605224609375
+      ]
+    },
+    {
+      "image": "114.Miniature_Poodle_n02113712_2274.jpg",
+      "true_class": "Miniature Poodle",
+      "clip_top1": "Bedlington Terrier",
+      "clip_top1_correct": false,
+      "prediction": "Bedlington Terrier",
+      "correct": false,
+      "used_lvlm": false,
+      "entropy": NaN,
+      "top_k_candidates": [
+        "Bedlington Terrier",
+        "Standard Poodle",
+        "Miniature Poodle",
+        "Kerry Blue Terrier",
+        "Sealyham Terrier"
+      ],
+      "top_k_probs": [
+        0.35888671875,
+        0.35888671875,
+        0.1519775390625,
+        0.0614013671875,
+        0.0208892822265625
+      ]
+    },
+    {
+      "image": "115.Standard_Poodle_n02113799_1537.jpg",
+      "true_class": "Standard Poodle",
+      "clip_top1": "Standard Poodle",
+      "clip_top1_correct": true,
+      "prediction": "Standard Poodle",
+      "correct": true,
+      "used_lvlm": false,
+      "entropy": NaN,
+      "top_k_candidates": [
+        "Standard Poodle",
+        "Kerry Blue Terrier",
+        "Miniature Poodle",
+        "Bedlington Terrier",
+        "Giant Schnauzer"
+      ],
+      "top_k_probs": [
+        0.48486328125,
+        0.2291259765625,
+        0.11883544921875,
+        0.05975341796875,
+        0.049530029296875
+      ]
+    },
+    {
+      "image": "116.Mexican_Hairless_n02113978_2888.jpg",
+      "true_class": "Mexican Hairless",
+      "clip_top1": "German Short-haired Pointer",
+      "clip_top1_correct": false,
+      "prediction": "Mexican Hairless",
+      "correct": true,
+      "used_lvlm": true,
+      "entropy": 1.9951171875,
+      "top_k_candidates": [
+        "German Short-haired Pointer",
+        "Mexican Hairless",
+        "Italian Greyhound",
+        "Black-and-tan Coonhound",
+        "Weimaraner"
+      ],
+      "top_k_probs": [
+        0.357177734375,
+        0.287109375,
+        0.09466552734375,
+        0.0433349609375,
+        0.035919189453125
+      ]
+    },
+    {
+      "image": "117.Dingo_n02115641_925.jpg",
+      "true_class": "Dingo",
+      "clip_top1": "Dhole",
+      "clip_top1_correct": false,
+      "prediction": "Dhole",
+      "correct": false,
+      "used_lvlm": true,
+      "entropy": 2.234375,
+      "top_k_candidates": [
+        "Dhole",
+        "Dingo",
+        "African Hunting Dog",
+        "Basenji",
+        "Schipperke"
+      ],
+      "top_k_probs": [
+        0.369384765625,
+        0.17724609375,
+        0.158935546875,
+        0.05322265625,
+        0.03955078125
+      ]
+    },
+    {
+      "image": "118.Dhole_n02115913_1142.jpg",
+      "true_class": "Dhole",
+      "clip_top1": "Dhole",
+      "clip_top1_correct": true,
+      "prediction": "Dhole",
+      "correct": true,
+      "used_lvlm": false,
+      "entropy": NaN,
+      "top_k_candidates": [
+        "Dhole",
+        "Dingo",
+        "Basenji",
+        "African Hunting Dog",
+        "Kelpie"
+      ],
+      "top_k_probs": [
+        0.9931640625,
+        0.002460479736328125,
+        0.0015401840209960938,
+        0.0011091232299804688,
+        0.0003833770751953125
+      ]
+    },
+    {
+      "image": "119.African_Hunting_Dog_n02116738_8653.jpg",
+      "true_class": "African Hunting Dog",
+      "clip_top1": "African Hunting Dog",
+      "clip_top1_correct": true,
+      "prediction": "African Hunting Dog",
+      "correct": true,
+      "used_lvlm": false,
+      "entropy": NaN,
+      "top_k_candidates": [
+        "African Hunting Dog",
+        "Saluki",
+        "Toy Terrier",
+        "Border Collie",
+        "Collie"
+      ],
+      "top_k_probs": [
+        0.99755859375,
+        0.0004718303680419922,
+        0.0003616809844970703,
+        0.00021946430206298828,
+        0.0001709461212158203
+      ]
+    }
+  ]
+}
